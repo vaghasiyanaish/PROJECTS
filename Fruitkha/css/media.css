@@ -1,0 +1,139 @@
+
+/* XL */
+
+@media(max-width:1399px){
+	.container{
+		max-width:1140px;
+	}
+	
+	/* PRODUCTS */
+	
+	.line{
+		display:none;
+	}
+}
+
+/* LG */
+
+@media(max-width:1199px){
+	.container{
+		max-width:960px;
+	}
+	.col-lg-6{
+		width:50%;
+	}
+	.col-lg-12{
+		width:100%
+	}
+	.news .line{
+		display:none;
+	}
+	
+	/* PRODUCTS */
+	
+	.products .col-4:not(:last-child) .product-item1 , .news .col-4:not(:last-child) .news-item{
+		margin-bottom:30px;
+	}
+	
+	/* DEALS */
+	
+	.sale-img .sticker2 a{
+		transform:translate(370px,240px);
+	}
+	
+	/* FOOTER */
+	
+	.footer .col-3:not(:last-child) .footer-content{
+		margin-right:10px;
+		margin-bottom:10px;
+	}
+	
+}
+
+/* MD */
+
+@media(max-width:991px){
+	.container{
+		max-width:720px;
+	}
+	.col-md-6{
+		width:50%;
+	}
+	.col-md-12{
+		width:100%;
+	}
+	
+	/* HEADER */
+	
+	header nav{
+		position:absolute;
+		top:100%;
+		left:0;
+		right:0;
+		background-color:grey;
+		display:none;
+	}
+	header nav ul{
+		flex-direction:column;
+	}
+	header .toggle{
+		color:orange;
+		display:block;
+	}
+	
+	/* SERVICE */
+	
+	.service .col-4:not(:last-child) .service-item{
+		margin-bottom:15px;
+	}
+	
+	/* DEALS */
+	
+	.sale-img .sticker2 a{
+		transform:translate(300px,200px);
+	}
+	
+	
+}
+
+/* SM */
+
+@media(max-width:767px){
+	.container{
+		max-width:540px;
+	}
+	.col-sm-12{
+		width:100%;
+	}
+}
+	
+	/* BANNER */
+	
+	.banner h1{
+		font-size:50px;
+	}
+	
+	/* DEALS */
+	
+	.sale-img .sticker2 a{
+		transform:translate(200px,130px);
+	}
+	
+
+/* XS */
+
+@media(max-width:575px){
+	.container{
+		max-width:100%;
+	}
+	.ri-shopping-cart-fill ,.ri-search-eye-fill{
+		display:none;
+	}
+	
+	/* DEALS */
+	
+	.sale-img .sticker2 a{
+		transform:translate(190px,130px);
+	}
+
+}

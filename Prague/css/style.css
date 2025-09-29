@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+    padding:0px;
+    margin:0px;
+}
+body{
+    font-family: 'Inter 18pt';
+}
+
+/* MAIN */
+
+/* HERO */
+
+.banner{
+    background-image: url(../image/banner.jpg);
+    background-color: rgba(0,0,0,0.3);
+    background-blend-mode: color;
+    height:650px;
+    background-position: center;
+    background-size: cover;
+}
+
+/* ABOUT */
+
+.about{
+    margin:80px 0;
+}
+.about .background-text h2{
+    font-size: 300px;
+    background-image: url(../image/about-bg.jpg);
+    background-clip: text;
+    color: transparent;
+}
+.about .background-text p{
+    background-image: url(../image/about-bg.jpg);
+    background-clip: text;
+    color: transparent;
+}
+.background-text{
+    border:10px solid rgb(31, 31, 70);
+    background-image: url(../image/about-bg.jpg);
+    background-clip: text; 
+}
+.about-content h2{
+    font-size:40px;
+    font-weight:900;
+    margin-bottom: 0px!important;
+}
+
+/* PROJECTS */
+
+.project-content h2{
+    font-size: 35px;
+    font-weight: 700;
+}

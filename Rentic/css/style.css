@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Jost'!important;
+}
+
+    /* HEADER */
+
+header nav ul li:last-child a{
+    background-color: #fd5622;
+    padding: 15px 20px;
+}
+
+    /* MAIN */
+
+.benner{
+    background-image: url(../img/lemo.jpg);
+    height: 729px;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: color;
+    transition: 0.4s;
+}
+
+.benner:hover{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.benner:hover .benner-content h1{
+    color: white!important;
+}
+
+.benner-content h1{
+    font-size: 100px;
+    font-family: 'Yesteryear';
+    font-display: swap;
+    transition: 0.4s;
+}
+
+    /* FORM */
+
+.form{
+    background-color: #eeeeee;
+}
+
+    /* RECENT CAR */
+
+.recent-cars{
+    background-image: url(../img/recent-bg.png);
+}
+
+.recent-title h2{
+    font-weight: 500;
+}
+
+.recent-title h2 span{
+    color: #fd5622;
+}
+
+.recent-content ul li p{
+    font-size: 13px;
+}
+
+    /* CAR PARTNER */
+
+.partners{
+    padding: 100px 0;
+    background-image: url(../img/partner3.webp);
+    background-repeat: no-repeat;
+}
+
+.img-partner2 img{
+    position: absolute;
+    right: -20px;
+    bottom: -70px;
+}
+
+.partner-item{
+    padding-top: 100px;
+    margin-left: 120px;
+}
+
+.partner-item h2 span{
+    color: #fd5622;
+}
+
+.partner-item h2{
+    line-height: 70px;
+    font-weight: 500;
+}
+
+.partner-item a{
+    background-color: #fd5622;
+}
+
+    /* STEPS */
+
+.steps{
+    padding: 100px 0;
+    background-image: url(../img/partner3.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.step-title h2{
+    font-weight: 500;
+}
+
+.step-title h2 span{
+    color: #fd5622;
+}
+
+.step-content{
+    background-image: url(../img/partner4.png);
+    background-size: cover;
+    background-position: center;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+    /* NEW CAR */
+
+.new-cars{
+    background-image: url(../img/new-car.jpg);
+    background-size: cover;
+    padding: 200px 0;
+}
+
+.new-cars .bi-play-fill{
+    margin-right: 180px;
+}
+
+.new-cars h2{
+    font-weight: 500;
+}
+
+    /* CLIENTS */
+
+.clients{
+    background-image: url(../img/recent-bg.png);
+}
+
+.client-title h2{
+    font-weight: 500;
+}
+
+.client-title h2 span{
+    color: #fd5622;
+}
+
+    /* CAR QUS */
+
+.car-qus{
+    padding: 100px 0;
+    background-image: url(../img/partner3.webp);
+    background-repeat: no-repeat;
+}
+
+.car-qus-img img{
+    width: 520px;
+    height: 720px;
+}
+
+.car-qus-content h2{
+    font-weight: 500;
+    line-height: 60px;
+}
+
+.car-qus-content h2 span{
+    color: #fd5622;
+}
+
+    /* COMPANIES */
+
+.companies{
+   padding-bottom: 80px;
+}
+
+.companie-img img{
+    opacity: 0.2;
+    transition: 0.4s;
+}
+
+.companie-img img:hover{
+    opacity: 1;
+}
+
+    /* NEWS */
+
+.news{
+    background-image: url(../img/recent-bg.png);
+    padding: 100px 0;
+}
+
+.news-title h2{
+    font-weight: 500;
+}
+
+.news-title h2 span{
+    color: #fd5622;
+}
+
+.box{
+    position: absolute;
+    right: 30px;
+    bottom: 120px;
+}
+
+
+.menu{
+    position: fixed;
+    bottom: 50%;
+    right: 0;
+    transform: translateY(50%);
+}
+
+.menu a{
+    background-color: #fd5622;
+}
+
+.line{
+    border: 3px solid #fd5622;
+}
+
+    /* FOOTER */
+
+footer{
+    background-color: #1f1c1c;
+}
+
+form input{
+    background-color: #2b2727;
+}
+
+form .bi-envelope{
+    position: absolute;
+    top: 10px;
+    left: 15px;
+}

@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+    padding:0px;
+    margin:0px;
+}
+body{
+    font-family: 'Roboto Condensed';
+}
+
+/* CAROUSEL */
+
+.carousel-inner .carousel-item{
+    background-image: url(img/slide1.jpg);
+    background-color: rgba(0, 0, 0, 0.3);
+    background-blend-mode: color;
+    background-position: center;
+    background-size: cover;
+    height: 700px;
+}
+.carousel-inner .carousel-item:nth-child(2){
+    background-image: url(img/slide2.jpg);
+}
+.carousel-inner .carousel-item:nth-child(3){
+    background-image: url(img/slide3.jpg);
+}
+.carousel-inner .carousel-item:nth-child(4){
+    background-image: url(img/slide4.jpg);
+}
+.carousel-indicators [data-bs-target]{
+    width: 50px !important;
+    height:50px !important;
+    background-image: url(img/islide-1.jpg);
+    background-size: cover;
+    border:2px solid transparent !important;
+}
+.carousel-indicators button:nth-child(2)[data-bs-target]{
+    background-image:url(img/islide-2.jpg) ;
+}
+.carousel-indicators button:nth-child(3)[data-bs-target]{
+    background-image:url(img/islide-3.jpg) ;
+}
+.carousel-indicators button:last-child[data-bs-target]{
+    background-image:url(img/islide-4.jpg) ;
+}
+.carousel-indicators .active{
+    border:2px solid white!important;
+}
+
+/* PHOTO */
+
+.photo{
+    margin:50px 0;
+}
+
+/* REVIEW */
+
+.review{
+    background: url(img/review.jpg) rgba(0, 0, 0, 0.3);
+    background-blend-mode: darken;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height:400px;
+    padding:120px;
+  }
+
+/* CONTACT */
+
+.contact{
+  background: url(img/contect.jpg) rgba(0, 0, 0, 0.3);
+  background-blend-mode: darken;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height:400px;
+  padding:120px;
+}
+.contact a{
+    background-color: aliceblue;
+    color:black;
+    padding:12px 15px;
+}
+
+/* ABOUT */
+
+.about img{
+    border-radius: 44% 56% 62% 38% / 51% 47% 53% 49% ;
+}
+
